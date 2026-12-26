@@ -36,7 +36,7 @@ Some of its features include:
 
 **Programming & Querying:** Python, Java, SQL  
 **Web Development:** Flask, SQLAlchemy, Jinja2  
-**Databases:** MariaDB  
+**Databases:** MariaDB, MongoDB  
 **Additional tools & academic exposure:** Power BI, Excel, R, SPSS  
 **Tools:** Git, GitHub
 
