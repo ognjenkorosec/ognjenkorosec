@@ -2,9 +2,6 @@
 
 ### Business Informatics Student | Data · Software · Technology
 
-*Where business meets technology.*
-
----
 
 ## About Me
 
